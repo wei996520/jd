@@ -1,0 +1,35 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd" >
+<!--
+2013-9-30: Created.
+-->
+<svg>
+<metadata>
+Created by iconfont
+</metadata>
+<defs>
+
+<font id="iconfont" horiz-adv-x="1024" >
+  <font-face
+    font-family="iconfont"
+    font-weight="500"
+    font-stretch="normal"
+    units-per-em="1024"
+    ascent="896"
+    descent="-128"
+  />
+    <missing-glyph />
+    
+    <glyph glyph-name="renminbidanjia" unicode="&#58902;" d="M783.612 728.435L575.025 432.742h164.392v-65.367H547.91v-90.024h191.507v-66.184H547.91v-131.088h-98.529V211.167H250.865V277.35H449.38v90.024H250.865v65.367h169.374L213.646 728.435h111.089c96.536-146.85 155.141-240.007 175.922-279.397h1.992c7.047 16.226 26.331 48.891 57.787 97.996l118.135 181.4h105.04z"  horiz-adv-x="1024" />
+
+    
+    <glyph glyph-name="jiantou-you" unicode="&#59087;" d="M705 383.9L518.3 570.7l36.3 36.2 222.8-223-222.8-222.8-36.2 36.2z"  horiz-adv-x="1024" />
+
+    
+    <glyph glyph-name="jiantou-zuo" unicode="&#59086;" d="M429.7 287.5l186.7-186.8-36.2-36.1-222.9 222.9 222.9 222.8 36.2-36.2z"  horiz-adv-x="1024" />
+
+    
+
+
+  </font>
+</defs></svg>

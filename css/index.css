@@ -1,0 +1,1099 @@
+.grid {
+    height: 480px;
+    margin-bottom: 20px;
+}
+
+.grid-col1 {
+    width: 190px;
+    height: 100%;
+    background-color: #6e6568;
+    color: #fff;
+    /* 不是给字，给/样式 */
+    font-size: 14px;
+    position: relative;
+}
+
+.ad {
+    width: 250px;
+    height: 480px;
+    background-color: #bfa;
+    position: absolute;
+    top: 0;
+    left: -250px;
+}
+
+.ad-r {
+    position: absolute;
+    top: 0;
+    left: 250px;
+    z-index: 999;
+    height: 480px;
+    width: 0;
+    /* 这个图片做动画，所以给他过渡 */
+    transition: all 0.8s;
+}
+
+.ad:hover .ad-r {
+    /* 鼠标经过ad这个盒子的时候，里面的.ad-r盒子的宽度会变成990px */
+    width: 990px;
+}
+
+.grid-col1 a {
+    color: #fff;
+    font-size: 14px;
+    margin: 0 3px;
+}
+
+.grid-col1 a:hover {
+    color: #f10215;
+}
+
+.grid-col1 ul {
+    padding: 10px 0;
+}
+
+.grid-col1 ul li {
+    padding-left: 12px;
+    height: 29px;
+    line-height: 24px;
+}
+
+.grid-col1 ul li:hover {
+    background-color: #9c9698;
+}
+
+.grid-col2 {
+    width: 790px;
+    height: 100%;
+    margin-left: 10px;
+}
+
+/* banner部分 */
+
+.grid-col2-b div {
+    float: left;
+    margin-top: 10px;
+}
+
+.grid-col2-b div:last-child {
+    float: right;
+    margin-top: 10px;
+}
+
+/* 箭头部分 */
+
+.grid-col2-t {
+    position: relative;
+}
+
+.grid-col2-t .left {
+    width: 25px;
+    height: 35px;
+    line-height: 35px;
+    background-color: rgba(0, 0, 0, .15);
+    border-radius: 0;
+    border-top-right-radius: 18px;
+    border-bottom-right-radius: 18px;
+    position: absolute;
+    z-index: 2;
+    color: #fff;
+    top: 50%;
+    left: 0;
+}
+
+.grid-col2-t .left:hover, .grid-col2-t .right:hover {
+    background-color: rgba(0, 0, 0, .7);
+    transition: 2s ease;
+}
+
+.grid-col2-t .right {
+    width: 25px;
+    height: 35px;
+    line-height: 35px;
+    background-color: rgba(0, 0, 0, .15);
+    border-radius: 0;
+    border-top-left-radius: 18px;
+    border-bottom-left-radius: 18px;
+    position: absolute;
+    top: 50%;
+    right: 0;
+    color: #fff;
+}
+
+.grid-col2-t .right-Jt {
+    margin-left: 5px;
+}
+
+.circle {
+    width: 167px;
+    height: 20px;
+    background: rgba(255, 255, 255, .3);
+    position: absolute;
+    left: 304px;
+    bottom: 20px;
+    border-radius: 10px;
+    padding-left: 8px;
+}
+
+.circle li {
+    width: 12px;
+    height: 12px;
+    background-color: #fff;
+    border-radius: 50%;
+    float: left;
+    margin: 4px;
+    /* 鼠标经过会变成小手 */
+    cursor: pointer;
+}
+
+.circle .current {
+    background-color: #f10215;
+}
+
+.grid-col3 {
+    width: 190px;
+    height: 100%;
+}
+
+/* 右边模块 */
+
+.login {
+    height: 85px;
+    border-bottom: 1px solid #ccc;
+    background-color: #fff;
+    padding: 15px;
+}
+
+.login-t {
+    width: 95px;
+    height: 60px;
+    line-height: 20px;
+    font-size: 12px;
+    /* 强制一行内显示 */
+    white-space: nowrap;
+    overflow: hidden;
+    /* 超出的部分用省略号显示 */
+    text-overflow: ellipsis;
+    color: #666;
+    /* 把文字挤过去 */
+    padding-left: 60px;
+    position: relative;
+}
+
+.login-t a {
+    color: #666;
+}
+
+.login-t a:hover {
+    color: #f10215;
+}
+
+.login-b a {
+    display: inline-block;
+    width: 70px;
+    height: 20px;
+    line-height: 20px;
+    border: 2px solid #f10215;
+    margin-right: 3px;
+    text-align: center;
+    color: #f10215;
+}
+
+.login-b a:hover {
+    background-color: #f10215;
+    color: #fff;
+}
+
+.user-info {
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: url(../img/sprite_userinfo@1x.png)no-repeat -70px 0;
+}
+
+.user-info img {
+    width: 40px;
+    border-radius: 50%;
+    margin: 5px;
+}
+
+.news {
+    height: 154px;
+    border-bottom: 1px solid #ccc;
+    background-color: #fff;
+    padding: 7px 13px 0;
+    box-sizing: border-box;
+}
+
+.news-t {
+    height: 19px;
+    border-bottom: 1px solid #ccc;
+    position: relative;
+}
+
+.news-t a {
+    float: left;
+    height: 17px;
+    line-height: 17px;
+}
+
+.cuxiao {
+    width: 38px;
+    border-right: 1px solid #ccc;
+}
+
+.gg {
+    margin-left: 15px;
+}
+
+.news-t .more {
+    float: right;
+}
+
+.news-t div {
+    width: 28px;
+    height: 2px;
+    background-color: #f10215;
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+}
+
+.nesw-b ul {
+    padding-top: 15px;
+}
+
+.nesw-b li {
+    height: 23px;
+    line-height: 23px;
+}
+
+.nesw-b ul a:hover {
+    color: #f10215;
+}
+
+.nesw-b ul a {
+    color: #666;
+}
+
+.espand {
+    height: 209px;
+    background-color: #fff;
+    /* 溢出的部分给隐藏 */
+    overflow: hidden;
+}
+
+/* 服务模块 */
+
+.espand ul {
+    /* 让ul超过父元素的宽度 可以包含li */
+    width: 195px;
+}
+
+.espand li {
+    width: 47px;
+    height: 69px;
+    border-right: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+    float: left;
+}
+
+.espand a {
+    display: block;
+    padding-top: 15px;
+    text-align: center;
+}
+
+.espand li i {
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 10px;
+    background: url(../img/sprite_fs@1x.png) no-repeat;
+}
+
+.espand li:first-child i {
+    width: 18px;
+    height: 23px;
+    background-position: -5px -88px;
+}
+
+.espand li:nth-child(2) i {
+    width: 20px;
+    height: 23px;
+    background-position: -2px -46px;
+}
+
+.espand li:nth-child(3) i {
+    width: 18px;
+    height: 23px;
+    background-position: -47px -90px;
+}
+
+.espand li:nth-child(4) i {
+    width: 24px;
+    height: 23px;
+    background-position: -88px -6px;
+}
+
+.espand li:nth-child(5) i {
+    width: 22px;
+    height: 23px;
+    background-position: -89px -47px;
+}
+
+.espand li:nth-child(6) i {
+    width: 18px;
+    height: 23px;
+    background-position: -3px -2px;
+}
+
+.espand li:nth-child(7) i {
+    width: 22px;
+    height: 23px;
+    background-position: -45px -48px;
+}
+
+.espand li:nth-child(8) i {
+    width: 15px;
+    height: 23px;
+    background-position: -93px -89px;
+}
+
+.espand li:nth-child(9) i {
+    width: 18px;
+    height: 23px;
+    background-position: -135px 0px;
+}
+
+.espand li:nth-child(10) i {
+    width: 17px;
+    height: 23px;
+    background-position: -136px -44px;
+}
+
+.espand li:nth-child(11) i {
+    width: 22px;
+    height: 23px;
+    background-position: -132px -92px;
+}
+
+.espand li:nth-child(12) i {
+    width: 15px;
+    height: 23px;
+    background-position: -47px 0px;
+}
+
+/*  中间广告开始 */
+
+.wei {
+    height: 260px;
+    background-color: #fff;
+}
+
+.clock {
+    width: 190px;
+    height: 190px;
+    margin: 0 auto;
+    margin-top: 50px;
+    border-radius: 50%;
+    position: relative;
+    background: url(../img/845e5fe20ee8d3af84cab85731711cd3.jpg);
+    background-size: cover;
+}
+
+.clock>div {
+    position: absolute;
+    /* 元素在父元素中居中 */
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+}
+
+.hour-wrapper {
+    width: 70%;
+    height: 70%;
+    /* background-color: pink; */
+    animation: run 7200s infinite;
+}
+
+.hour {
+    height: 50%;
+    width: 5px;
+    background-color: black;
+    margin: 0 auto;
+}
+
+.min-wrapper {
+    width: 80%;
+    height: 80%;
+    /* background-color: pink; */
+    animation: run 600s linear infinite;
+}
+
+.min {
+    height: 50%;
+    width: 4px;
+    background-color: black;
+    margin: 0 auto;
+}
+
+.sec-wrapper {
+    width: 90%;
+    height: 90%;
+    /* background-color: pink; */
+    animation: run 60s steps(60) infinite;
+}
+
+.sec {
+    height: 50%;
+    width: 2px;
+    background-color: #f10215;
+    margin: 0 auto;
+}
+
+/* 创建关键帧 */
+
+@keyframes run {
+    from {
+        transform: rotateZ(0)
+    }
+    to {
+        transform: rotateZ(360deg)
+    }
+}
+
+.wei img {
+    width: 140px;
+    height: 140px;
+}
+
+.wei-wei {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.wei h6 {
+    font-size: 12px;
+    font-weight: 400;
+    color: #333;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 160px;
+    margin: 13px auto;
+}
+
+.wei .wei-1 {
+    width: 190px;
+    height: 260px;
+    float: left;
+    background-color: #999;
+}
+
+.wei-2, .wei-3, .wei-4, .wei-5, .wei-6 {
+    width: 200px;
+    height: 260px;
+    float: left;
+}
+
+.wei-2,.wei-6 {
+    position: relative;
+}
+
+.wei-2 .left {
+    width: 25px;
+    height: 35px;
+    line-height: 35px;
+    background-color: rgba(0, 0, 0, .15);
+    border-radius: 0;
+    border-top-right-radius: 18px;
+    border-bottom-right-radius: 18px;
+    position: absolute;
+    z-index: 2;
+    color: #fff;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+}
+
+.wei-6 .right {
+    width: 25px;
+    height: 35px;
+    line-height: 35px;
+    background-color: rgba(0, 0, 0, .15);
+    border-radius: 0;
+    border-top-left-radius: 18px;
+    border-bottom-left-radius: 18px;
+    position: absolute;
+    top: 50%;
+    right: 0;
+    color: #fff;
+    transform: translateY(-50%);
+}
+.wei-2 .left:hover, .wei-6 .right:hover {
+    background-color: rgba(0, 0, 0, .7);
+    transition: 2s ease;
+}
+.wei-2 .jiage, .wei-3 .jiage, .wei-4 .jiage, .wei-5 .jiage, .wei-6 .jiage {
+    width: 92px;
+    height: 23px;
+    line-height: 22px;
+    border: 1px solid #f10215;
+    box-sizing: border-box;
+    text-align: center;
+    float: left;
+    margin-left: 18px;
+    background-color: #f10215;
+    position: relative;
+}
+
+.wei-2 .jiage-1, .wei-3 .jiage-1, .wei-4 .jiage-1, .wei-5 .jiage-1, .wei-6 .jiage-1 {
+    width: 66px;
+    height: 23px;
+    color: #999;
+    text-align: center;
+    text-decoration: line-through;
+    border: 1px solid #f10215;
+    box-sizing: border-box;
+    float: left;
+}
+
+.gen {
+    color: #fff;
+    font-size: 12px;
+    font-weight: 400
+}
+
+.gen-1 {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.gen-1::before {
+    content: "";
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 22px 8px 0 0;
+    position: absolute;
+    top: -1px;
+    left: 83px;
+    border-color: transparent white transparent transparent;
+}
+.jiage-1 a{
+    color: #999;
+}
+.jiage::after {
+    content: "";
+    display: block;
+    width: 1px;
+    height: 200px;
+    background: linear-gradient(180deg, white, #eeeeee, white);
+    position: absolute;
+    top: -200px;
+    left: 180px;
+}
+
+.gen-3 {
+    font-size: 10px;
+    color: #999;
+}
+
+/*  */
+
+.grid-c1 {
+    height: 45px;
+    line-height: 45px;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.grid-c1 h5 {
+    font-size: 28px;
+}
+
+.box4 {
+    height: 370px;
+    margin-bottom: 10px;
+}
+
+.box5, .box6, .box7, .box8 {
+    width: 290px;
+    height: 370px;
+    float: left;
+}
+
+/* 第一张图 */
+
+.box5 {
+    background-color: #cee5e8;
+}
+
+.box6 {
+    margin: 0 10px;
+    background-color: rgb(208, 232, 221);
+}
+
+.box7 {
+    margin-right: 10px;
+}
+
+.cc .luntai, .dd .luntai {
+    margin-top: 70px;
+}
+
+.box4 .cc, .box4 .dd {
+    text-align: center;
+}
+
+.cc .p1 {
+    font-size: 30px;
+    color: #418591;
+    margin-top: 44px;
+}
+
+.cc .p2 {
+    color: #616666;
+    margin-top: 10px;
+    font-size: 17px;
+}
+
+/* 第二张图 */
+
+.dd img {
+    width: 160px;
+    height: 160px;
+}
+
+.dd .p3 {
+    font-size: 30px;
+    color: rgb(117, 164, 145);
+    margin-top: 44px;
+}
+
+.dd .p4 {
+    color: rgb(131, 131, 129);
+    margin-top: 10px;
+    font-size: 17px;
+}
+
+/* 第三张图 */
+
+.box4 .aa, .box4 .bb {
+    width: 290px;
+    height: 180px;
+    background-color: #fff;
+}
+
+.box4 .aa {
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.aa .zz {
+    float: left;
+    margin-top: 50px;
+    margin-left: 30px;
+}
+
+.aa .xx {
+    float: right;
+    margin-top: 50px;
+    margin-right: 20px;
+}
+
+.aa img {
+    width: 100px;
+    height: 100px;
+}
+
+#sanc {
+    position: absolute;
+    top: 15px;
+    left: 30px;
+    font-size: 22px;
+    font-weight: 700;
+    color: #333;
+}
+
+#sanv {
+    position: absolute;
+    top: 25px;
+    left: 90px;
+    font-size: 14px;
+    color: #999;
+}
+
+/*  */
+
+.box4 .bb {
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.bb .zz {
+    float: left;
+    margin-top: 50px;
+    margin-left: 30px;
+}
+
+.bb .xx {
+    float: right;
+    margin-top: 50px;
+    margin-right: 20px;
+}
+
+.bb img {
+    width: 100px;
+    height: 100px;
+}
+
+#sanc, #sanq, #sanf, #sany {
+    position: absolute;
+    top: 15px;
+    left: 30px;
+    font-size: 22px;
+    font-weight: 700;
+    color: #333;
+}
+
+#sanv {
+    position: absolute;
+    top: 25px;
+    left: 90px;
+    font-size: 14px;
+    color: #999;
+}
+
+#sana, #sanv {
+    position: absolute;
+    top: 22px;
+    left: 125px;
+    font-size: 14px;
+    color: #999;
+}
+#sanu{
+    position: absolute;
+    top: 24px;
+    left: 90px;
+    font-size: 14px;
+    color: #999;
+}
+#sanb {
+    position: absolute;
+    top: 22px;
+    left: 100px;
+    font-size: 14px;
+    color: #999;
+}
+
+/*  */
+
+.qq {
+    height: 180px;
+}
+
+.qq .qq-1, .qq-2, .qq-3, .qq-4 {
+    width: 290px;
+    height: 180px;
+    background-color: #fff;
+    float: left;
+}
+
+.qq .qq-1, .qq .qq-2, .qq .qq-3, .qq .qq-4 {
+    position: relative;
+}
+
+.qq .qq-2 {
+    margin: 0 10px;
+}
+
+.qq .qq-3 {
+    margin-right: 10px;
+}
+
+.qq img {
+    width: 100px;
+    height: 100px;
+}
+
+.qq-1 .zz, .qq-2 .zz, .qq-3 .zz, .qq-4 .zz {
+    float: left;
+    margin-top: 55px;
+    margin-left: 30px;
+}
+
+.qq-1 .xx, .qq-2 .xx, .qq-3 .xx, .qq-4 .xx {
+    float: right;
+    margin-top: 55px;
+    margin-right: 20px;
+}
+
+.sanc {
+    position: absolute;
+    top: 20px;
+    left: 30px;
+    font-size: 22px;
+    font-weight: 700;
+    color: #333;
+}
+
+.qq-1 .sanv {
+    position: absolute;
+    top: 30px;
+    left: 102px;
+    font-size: 14px;
+    color: #999;
+}
+
+.qq-2 .sani, .qq-3 .sani, .qq-4 .sani {
+    position: absolute;
+    top: 30px;
+    left: 124px;
+    font-size: 14px;
+    color: #999;
+}
+
+/*  */
+
+.weixin {
+    height: 180px;
+    margin-top: 10px;
+}
+
+.weixin img {
+    width: 100px;
+    height: 100px;
+}
+
+.weixin .qq-1, .qq-2, .qq-3, .qq-4 {
+    width: 290px;
+    height: 180px;
+    background-color: #fff;
+    float: left;
+}
+
+.weixin .qq-2 {
+    margin: 0 10px;
+}
+
+.weixin .qq-3 {
+    margin-right: 10px;
+}
+
+.weixin .qq-1, .weixin .qq-2, .weixin .qq-3, .weixin .qq-4 {
+    position: relative;
+}
+
+/*  */
+
+.momo {
+    height: 180px;
+    margin-top: 10px;
+}
+
+.momo img {
+    width: 100px;
+    height: 100px;
+}
+
+.momo .qq-1, .qq-2, .qq-3, .qq-4 {
+    width: 290px;
+    height: 180px;
+    background-color: #fff;
+    float: left;
+}
+
+.momo .qq-2 {
+    margin: 0 10px;
+}
+
+.momo .qq-3 {
+    margin-right: 10px;
+}
+
+.momo .qq-1, .momo .qq-2, .momo .qq-3, .momo .qq-4 {
+    position: relative;
+}
+
+#sabb {
+    position: absolute;
+    top: 30px;
+    left: 119px;
+}
+
+#sacc, #sadd {
+    position: absolute;
+    top: 30px;
+    left: 150px;
+}
+
+/* 为你推荐 */
+
+.grid-c2 {
+    height: 45px;
+    line-height: 45px;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.grid-c2 h5 {
+    font-size: 28px;
+}
+
+/*  */
+
+.feed-tab-wrapper {
+    height: 60px;
+    background-color: #fff;
+    margin-bottom: 10px;
+}
+
+.feed-tab {
+    width: 1080px;
+    height: 60px;
+    margin: 0 auto;
+}
+
+.feed-tab-wrapper .saaa {
+    width: 180px;
+    height: 60px;
+    position: relative;
+    float: left;
+}
+
+.feed-tab__item-title {
+    width: 180px;
+    height: 27px;
+    text-align: center;
+    color: #333;
+    margin-top: 7px;
+    /* font-size: 16px; */
+    font-weight: 700;
+    line-height: 27px;
+}
+
+.feed-tab-wrapper a {
+    font-size: 16px;
+}
+
+.feed-tab__item-title-text {
+    background: #e1251b;
+    color: #fff;
+    width: 70px;
+    height: 27px;
+    display: inline-block;
+    border-radius: 50px;
+    padding: 0 5px
+}
+
+.feed-tab__item-desc {
+    color: #e1251b;
+    font-size: 14px;
+}
+
+.feed-tab__item-gap {
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 40px;
+    margin: 10px 0;
+    width: 1px;
+    background-color: #dfdfdf;
+}
+
+/*  */
+
+.feed-tab-wrapper .jingxuan {
+    color: #333;
+    width: 70px;
+    height: 27px;
+    display: inline-block;
+    padding: 0 5px
+}
+
+.xihuan {
+    color: #999;
+    font-size: 14px;
+}
+
+/*  */
+
+.ggAA {
+    height: 322px;
+    margin-top: 10px;
+}
+
+.ggAA img {
+    width: 150px;
+    height: 150px;
+}
+
+.ggAA .ggAA-1, .ggAA-2, .ggAA-3, .ggAA-4, .ggAA-5 {
+    width: 230px;
+    height: 322px;
+    background-color: #fff;
+    float: left;
+}
+
+.ggAA-2, .ggAA-4 {
+    margin: 0 10px;
+}
+
+.ggBB {
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 25px;
+}
+
+.ggBB-1 {
+    width: 230px;
+    height: 65px;
+    box-sizing: border-box;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.ppp-1 {
+    font-size: 14px;
+    height: 48px;
+    line-height: 24px;
+    color: #666;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    display: -webkit-box;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.lol {
+    margin-top: 5px;
+    margin-left: 10px;
+}
+
+.lol .lol-1 {
+    color: #f10215;
+}
+
+.lol .lol-2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #f10215;
+}
+
+sub {
+    position: relative;
+    top: 0;
+    left: 0;
+}
+
+.ggAA a {
+    color: #999;
+}

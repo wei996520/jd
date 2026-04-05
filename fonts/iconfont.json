@@ -1,0 +1,30 @@
+{
+  "id": "1902666",
+  "name": "我的项目",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "11641854",
+      "name": "人民币单价 (2)",
+      "font_class": "renminbidanjia",
+      "unicode": "e616",
+      "unicode_decimal": 58902
+    },
+    {
+      "icon_id": "15463298",
+      "name": "箭头-右",
+      "font_class": "jiantou-you",
+      "unicode": "e6cf",
+      "unicode_decimal": 59087
+    },
+    {
+      "icon_id": "15463320",
+      "name": "箭头-左",
+      "font_class": "jiantou-zuo",
+      "unicode": "e6ce",
+      "unicode_decimal": 59086
+    }
+  ]
+}
